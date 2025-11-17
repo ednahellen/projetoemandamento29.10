@@ -1,0 +1,114 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ednah\\Documents\\Sistema Francisco\\DashboardDeGestaoDeProdutos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B6D9E377-FC15-4329-AE23-D227CE5F4C3F}|GPSFA-WinForms\\GPSFA-WinForms.csproj|C:\\Users\\ednah\\Documents\\Sistema Francisco\\DashboardDeGestaoDeProdutos\\gpsfa-winforms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6D9E377-FC15-4329-AE23-D227CE5F4C3F}|GPSFA-WinForms\\GPSFA-WinForms.csproj|solutionrelative:gpsfa-winforms\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6D9E377-FC15-4329-AE23-D227CE5F4C3F}|GPSFA-WinForms\\GPSFA-WinForms.csproj|c:\\users\\ednah\\documents\\sistema francisco\\dashboarddegestaodeprodutos\\gpsfa-winforms\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6D9E377-FC15-4329-AE23-D227CE5F4C3F}|GPSFA-WinForms\\GPSFA-WinForms.csproj|solutionrelative:gpsfa-winforms\\frmdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6D9E377-FC15-4329-AE23-D227CE5F4C3F}|GPSFA-WinForms\\GPSFA-WinForms.csproj|c:\\users\\ednah\\documents\\sistema francisco\\dashboarddegestaodeprodutos\\gpsfa-winforms\\frmeditarestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6D9E377-FC15-4329-AE23-D227CE5F4C3F}|GPSFA-WinForms\\GPSFA-WinForms.csproj|solutionrelative:gpsfa-winforms\\frmeditarestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6D9E377-FC15-4329-AE23-D227CE5F4C3F}|GPSFA-WinForms\\GPSFA-WinForms.csproj|c:\\users\\ednah\\documents\\sistema francisco\\dashboarddegestaodeprodutos\\gpsfa-winforms\\frmgerenciardadosdovoluntario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6D9E377-FC15-4329-AE23-D227CE5F4C3F}|GPSFA-WinForms\\GPSFA-WinForms.csproj|solutionrelative:gpsfa-winforms\\frmgerenciardadosdovoluntario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6D9E377-FC15-4329-AE23-D227CE5F4C3F}|GPSFA-WinForms\\GPSFA-WinForms.csproj|c:\\users\\ednah\\documents\\sistema francisco\\dashboarddegestaodeprodutos\\gpsfa-winforms\\frmgestaodevoluntarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B6D9E377-FC15-4329-AE23-D227CE5F4C3F}|GPSFA-WinForms\\GPSFA-WinForms.csproj|solutionrelative:gpsfa-winforms\\frmgestaodevoluntarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84E6957C-604D-0E2F-9753-528179305424}|..\\GPFranciscoVF\\GPFrancisco\\GPFrancisco.csproj|c:\\users\\ednah\\documents\\sistema francisco\\gpfranciscovf\\gpfrancisco\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmGestaoDeVoluntarios.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ednah\\Documents\\Sistema Francisco\\DashboardDeGestaoDeProdutos\\GPSFA-WinForms\\frmGestaoDeVoluntarios.cs",
+              "RelativeDocumentMoniker": "GPSFA-WinForms\\frmGestaoDeVoluntarios.cs",
+              "ToolTip": "C:\\Users\\ednah\\Documents\\Sistema Francisco\\DashboardDeGestaoDeProdutos\\GPSFA-WinForms\\frmGestaoDeVoluntarios.cs [Design]",
+              "RelativeToolTip": "GPSFA-WinForms\\frmGestaoDeVoluntarios.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T18:53:56.507Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmGerenciarDadosDoVoluntario.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ednah\\Documents\\Sistema Francisco\\DashboardDeGestaoDeProdutos\\GPSFA-WinForms\\frmGerenciarDadosDoVoluntario.cs",
+              "RelativeDocumentMoniker": "GPSFA-WinForms\\frmGerenciarDadosDoVoluntario.cs",
+              "ToolTip": "C:\\Users\\ednah\\Documents\\Sistema Francisco\\DashboardDeGestaoDeProdutos\\GPSFA-WinForms\\frmGerenciarDadosDoVoluntario.cs [Design]",
+              "RelativeToolTip": "GPSFA-WinForms\\frmGerenciarDadosDoVoluntario.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T18:53:52.804Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmEditarEstoque.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ednah\\Documents\\Sistema Francisco\\DashboardDeGestaoDeProdutos\\GPSFA-WinForms\\frmEditarEstoque.cs",
+              "RelativeDocumentMoniker": "GPSFA-WinForms\\frmEditarEstoque.cs",
+              "ToolTip": "C:\\Users\\ednah\\Documents\\Sistema Francisco\\DashboardDeGestaoDeProdutos\\GPSFA-WinForms\\frmEditarEstoque.cs [Design]",
+              "RelativeToolTip": "GPSFA-WinForms\\frmEditarEstoque.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T18:52:50.7Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmDashboard.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ednah\\Documents\\Sistema Francisco\\DashboardDeGestaoDeProdutos\\GPSFA-WinForms\\frmDashboard.cs",
+              "RelativeDocumentMoniker": "GPSFA-WinForms\\frmDashboard.cs",
+              "ToolTip": "C:\\Users\\ednah\\Documents\\Sistema Francisco\\DashboardDeGestaoDeProdutos\\GPSFA-WinForms\\frmDashboard.cs [Design]",
+              "RelativeToolTip": "GPSFA-WinForms\\frmDashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T18:50:09.848Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmLogin.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ednah\\Documents\\Sistema Francisco\\DashboardDeGestaoDeProdutos\\GPSFA-WinForms\\frmLogin.cs",
+              "RelativeDocumentMoniker": "GPSFA-WinForms\\frmLogin.cs",
+              "ToolTip": "C:\\Users\\ednah\\Documents\\Sistema Francisco\\DashboardDeGestaoDeProdutos\\GPSFA-WinForms\\frmLogin.cs [Design]",
+              "RelativeToolTip": "GPSFA-WinForms\\frmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T19:47:34.753Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmLogin.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\ednah\\Documents\\Sistema Francisco\\GPFranciscoVF\\GPFrancisco\\frmLogin.cs",
+              "RelativeDocumentMoniker": "..\\GPFranciscoVF\\GPFrancisco\\frmLogin.cs",
+              "ToolTip": "C:\\Users\\ednah\\Documents\\Sistema Francisco\\GPFranciscoVF\\GPFrancisco\\frmLogin.cs [Projeto]",
+              "RelativeToolTip": "..\\GPFranciscoVF\\GPFrancisco\\frmLogin.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T19:24:27.362Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
